@@ -1,1 +1,1 @@
-patategit commit -m "feat: initialisation de la documentation technique"
+patategit commit 
